@@ -15,11 +15,6 @@
 
 Если он запишет, что команда стала работать медленнее, то при следующем обсуждении моя же догадка может вернуться ко мне уже в качестве факта. Как сохранить то, что я увидел в отчёте, отдельно от того, как я это объяснил?
 
-### Модели и инструменты
-
-- В [Лаборатории Различений](https://yaroslav-dolgov.ru/lab) есть семь интерактивных моделей. Попробуйте изменить время ожидания решения и посмотрите, как это скажется на работе команды.
-- На странице [«Личные системы»](https://yaroslav-dolgov.ru/systems) я показываю, как устроены ЯМИР и Альма. Если за день с часов не пришло ни одного измерения, ЯМИР оставляет пропуск. Поставь я там ноль, и при расчёте среднего числа шагов этот день учитывался бы так, будто я не сделал ни шагу.
-
 [Сайт](https://yaroslav-dolgov.ru/) · [Тексты об управлении и мышлении](https://t.me/slow_clarity)
 
 </details>
@@ -35,10 +30,5 @@ Eight completed tasks might have been sitting in my own review queue all week. M
 One thing I explore in Discernment is how much of the answer we assume in the very act of asking a question. When I build AI tools, I have to decide what an assistant should remember from a conversation like this.
 
 If it saves “the team is slowing down,” my own guess could come back to me as a fact the next time we talk. How can the system keep what I observed separate from what I inferred?
-
-## Explore my work
-
-- [Discernment Lab](https://yaroslav-dolgov.ru/lab) has seven interactive models. Try changing how long a team waits for a decision and see what happens to its work.
-- See how [YAMIR and Alma](https://yaroslav-dolgov.ru/systems) work. If my watch sends no data for a day, YAMIR leaves a gap. A zero would bring down my average step count as if I hadn’t walked at all that day.
 
 [Website](https://yaroslav-dolgov.ru/) · [Writing on Telegram](https://t.me/slow_clarity) · Linked materials are in Russian.
