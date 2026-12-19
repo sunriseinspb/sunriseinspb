@@ -5,13 +5,17 @@
 
 Я практик управления и автор методологии [«Различение»](https://yaroslav-dolgov.ru/method). В управлении меня особенно занимают ситуации, когда решение уже пора принимать, а в чём, собственно, состоит задача, ещё предстоит разобраться.
 
-Допустим, я открываю отчёт и вижу, что за неделю у команды ни одной закрытой задачи. Прошу ИИ помочь мне написать сотрудникам и выяснить, почему они стали медленнее работать.
+Допустим, я открываю отчёт и вижу, что за неделю у команды ни одной закрытой задачи. Вот что я пишу в чат с ИИ.
 
-**А в какой момент я успел установить, что они стали медленнее работать?**
+> Почему команда стала медленнее работать?
 
-Вполне может оказаться, что восемь выполненных задач всю неделю ждали моего согласования. А я мог бы ещё минут пятнадцать обсуждать с ИИ, как бы мне потактичнее попросить людей поторопиться.
+**А откуда я взял, что дело в скорости работы?**
 
-В «Различении» мне интересно, как мы, ещё только формулируя вопрос, успеваем на него отчасти ответить. А когда я разрабатываю инструменты с ИИ, мне приходится решать, что именно помощник запомнит из такого разговора.
+Вполне может оказаться, что восемь выполненных задач всю неделю ждали моего согласования. А я мог бы ещё минут пятнадцать обсуждать с ИИ, что мешает людям работать быстрее. Что изменится, если я начну с другого вопроса?
+
+> За неделю в отчёте ни одной закрытой задачи. Что мне проверить, прежде чем делать выводы о работе команды?
+
+В «Различении» мне интересно, как мы, ещё только формулируя вопрос, успеваем на него отчасти ответить. Когда я разрабатываю ИИ-агента, мне приходится решать, что именно он запомнит из такого разговора.
 
 Если он запишет, что команда стала работать медленнее, то при следующем обсуждении моя же догадка может вернуться ко мне уже в качестве факта. Как сохранить то, что я увидел в отчёте, отдельно от того, как я это объяснил?
 
@@ -21,13 +25,17 @@
 
 I’m a management practitioner and the creator of [Discernment](https://yaroslav-dolgov.ru/method). I’m interested in how we make decisions under uncertainty, especially when we have to act before we’ve figured out which problem to solve.
 
-Suppose I open a dashboard and see that my team hasn’t closed a single task this week. I turn to an AI assistant for help writing an email to find out why the team has slowed down.
+Suppose I open a dashboard and see that my team hasn’t closed a single task this week. Here’s the prompt I type into an AI chat.
 
-**When did I establish that they’d slowed down?**
+> Why has my team slowed down?
 
-Eight completed tasks might have been sitting in my own review queue all week. Meanwhile, I could easily spend another fifteen minutes with the assistant finding a tactful way to ask everyone to hurry up.
+**How do I know the team has slowed down?**
 
-One thing I explore in Discernment is how much of the answer we assume in the very act of asking a question. When I build AI tools, I have to decide what an assistant should remember from a conversation like this.
+Eight completed tasks might have been sitting in my own review queue all week. I could easily spend another fifteen minutes discussing what’s holding the team back. What happens if I change the prompt?
+
+> This week’s report shows zero tasks closed. What should I check before drawing conclusions about the team’s work?
+
+One thing I explore in Discernment is how much of the answer we assume in the very act of asking a question. When I build AI tools, I have to decide what an AI agent should remember from a conversation like this.
 
 If it saves “the team is slowing down,” my own guess could come back to me as a fact the next time we talk. How can the system keep what I observed separate from what I inferred?
 
